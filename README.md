@@ -1,2 +1,3 @@
-# demonte-fr.github.io
-Site DÉMONTÉ : on ouvre tout, tout s'explique
+# DÉMONTÉ
+
+Site de la série DÉMONTÉ : https://demonte-fr.github.io
